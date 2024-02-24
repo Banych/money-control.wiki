@@ -4,6 +4,10 @@ Using Next.js as a fullstack framework can streamline development and potentiall
 
 List of features [click 🔗](https://github.com/Banych/money-control/wiki/Features-ideas)
 
+## Pages
+
+Idea of pages with breakdown structure [click 🔗](https://github.com/Banych/money-control/wiki/Idea-of-pages)
+
 ## Additional Considerations
 
 * **Security & Privacy:** Prioritize data security by following best practices for authentication, authorization, and data encryption in Next.js and Supabase. Clearly communicate data privacy policies and comply with relevant regulations.
